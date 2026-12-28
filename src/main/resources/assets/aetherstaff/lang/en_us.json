@@ -1,0 +1,7 @@
+{
+  "item.aetherstaff.aetherstaff": "Aetherstaff",
+  "item.aetherstaff.tooltip.charge": "Hold right-click to gather aether, release to cast",
+  "item.aetherstaff.tooltip.tier": "Spark, Lance, or Celestial Cataclysm at full charge",
+  "item.aetherstaff.tooltip.note": "Living targets only. It will not break your base.",
+  "message.aetherstaff.charge": "Aethercharge %s%%"
+}
