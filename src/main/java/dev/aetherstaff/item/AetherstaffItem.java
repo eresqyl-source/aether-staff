@@ -247,7 +247,7 @@ public class AetherstaffItem extends Item {
 
             double distance = Math.sqrt(squared);
             float falloff = Math.max(MIN_FALLOFF, 1.0F - 0.55F * (float) (distance / radius));
-            target.damage(world, world.getDamageSources().magic(), baseDamage * falloff);
+           target.damage(world.getDamageSources().magic(), baseDamage * falloff);
 
             double nx = distance < 0.05 ? 0.0 : (target.getX() - impact.x) / distance;
             double nz = distance < 0.05 ? 1.0 : (target.getZ() - impact.z) / distance;
@@ -288,7 +288,7 @@ public class AetherstaffItem extends Item {
                         && entity.squaredDistanceTo(center) <= radius * radius);
 
         for (LivingEntity target : targets) {
-            target.damage(world, world.getDamageSources().magic(), ECHO_DAMAGE);
+            target.damage(world.getDamageSources().magic(), ECHO_DAMAGE);
             target.takeKnockback(0.25, (target.getX() - center.x) / radius, (target.getZ() - center.z) / radius);
         }
     }
